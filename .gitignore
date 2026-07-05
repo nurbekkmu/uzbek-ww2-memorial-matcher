@@ -1,0 +1,16 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# scraped data and working files stay local -
+# only the small sample in data/samples/ is committed
+data/*
+!data/samples/
+
+*.xlsx
